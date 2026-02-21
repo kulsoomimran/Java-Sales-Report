@@ -1,0 +1,23 @@
+ProductID	Product	Category	Quantity	UnitPrice	Region	SalesRep
+Product A	Laptop	Electronics	5	75000	North	SaleA
+Product B	Mouse	Electronics	20	1200	South	SaleB
+Product C	Keyboard	Electronics	15	2500	East	SaleC
+Product D	Monitor	Electronics	8	30000	West	SaleD
+Product E	Printer	Electronics	4	45000	North	SaleA
+Product F	Desk	Furniture	6	15000	South	SaleB
+Product G	Chair	Furniture	12	8000	East	SaleC
+Product H	Notebook	Stationery	50	200	West	SaleD
+Product I	Pen	Stationery	100	50	North	SaleA
+Product J	Backpack	Accessories	18	3500	South	SaleB
+Product K	WaterBottle	Accessories	25	900	East	SaleC
+Product L	Tablet	Electronics	7	55000	West	SaleD
+Product M	Headphones	Electronics	14	6000	North	SaleA
+Product N	Speaker	Electronics	9	8500	South	SaleB
+Product O	Whiteboard	Stationery	3	7000	East	SaleC
+Product P	USBDrive	Electronics	30	1500	West	SaleD
+Product Q	Calculator	Stationery	11	1800	North	SaleA
+Product J	Backpack	Accessories	5	3500	South	SaleB
+Product J	Backpack	Accessories	10	3500	South	SaleC
+Product D	Monitor	Electronics	3	30000	West	SaleD
+Product A	Laptop	Electronics	2	75000	North	SaleB
+Product L	Tablet	Electronics	4	55000	West	SaleA
